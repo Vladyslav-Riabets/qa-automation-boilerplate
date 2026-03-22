@@ -1,0 +1,38 @@
+{
+	"name": "api_axios_jest_bolierplate",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "jest",
+		"test:watch": "jest --watch",
+		"test:coverage": "jest --coverage",
+		"test:report": "jest --coverage",
+		"test:smoke": "jest tests/smoke",
+		"test:functional": "jest tests/functional",
+		"test:negative": "jest tests/negative",
+		"test:integration": "jest tests/integration",
+		"test:mocking": "jest tests/mocking",
+		"test:regression": "jest tests/regression || true",
+		"lint": "eslint .",
+		"lint:fix": "eslint . --fix",
+		"format": "prettier --write \"**/*.{ts,js,json,md}\"",
+		"format:check": "prettier --check \"**/*.{ts,js,json,md}\""
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"dependencies": {
+		"axios": "^1.13.6"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"dotenv": "^17.3.1",
+		"eslint": "^10.1.0",
+		"globals": "^17.4.0",
+		"jest": "^30.3.0",
+		"jest-html-reporters": "^3.1.7",
+		"prettier": "^3.8.1"
+	}
+}
